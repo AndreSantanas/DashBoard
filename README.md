@@ -1,3 +1,28 @@
+# 🏠 Dashboard de Controle Residencial
+
+O **Dashboard de Controle Residencial** é um sistema desenvolvido em **React** que permite gerenciar dispositivos e automações de uma casa inteligente de forma prática, segura e centralizada.
+
+---
+
+## 🚀 Funcionalidades
+- Controle de iluminação, temperatura e segurança.  
+- Monitoramento em tempo real de dispositivos conectados.  
+- Interface intuitiva e responsiva.  
+- Integração com automações residenciais.  
+
+---
+
+## 🛠️ Tecnologias Utilizadas
+- **React.js**  
+- **JavaScript (ES6+)**  
+- **CSS3**  
+- **JSON** (para troca de informações)  
+
+---
+
+## 📂 Estrutura do Projeto
+
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
